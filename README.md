@@ -7,5 +7,11 @@
 you can also call me Ama or Yun!
 (I too go by Yuun, Yunha, Yunhwie.)
 
-  ╰┈➤I am a CIS girl— also a panromantic bisexual! I love elyeden and the color pink.
+  ╰┈➤I am a CIS girl— also a panromantic bisexual! I love ElyEden and the color pink. also, please don't take huge inspos off my ponies, or else I might think that you're copying me!!
  
+🐇🩷
+
+𑣲ᢉ𐭩- I am in fandoms such as ; BLUE LOCK, honkai impact 3rd, Honkai Star Rail, Limbus Company and Hello Charlotte. 
+
+..
+𐔌՞ ܸ.ˬ.ܸ՞𐦯 I love using emoticons and emojis! 
