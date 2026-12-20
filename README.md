@@ -6,10 +6,10 @@
 .
 .
 .
-you can also call me Ama or Yun!
+you can call me Ama or Yun!
 (I too go by Yuun, Yunha, Yunhwie.)
 
-  ╰┈➤I am a Brazilian CIS girl— also a panromantic bisexual that can speak english, portuguese and spanish! I love ElyEden and the color pink. also, please don't take huge inspos off my ponies, or else I might think that you're copying me!!
+  ╰┈➤I am a Brazilian CIS girl— also a panromantic bisexual that can speak english, portuguese and spanish! I love ElyEden, fps games (even though I suck at them) and the color pink. i am mainly playing roblox or chatting with someone, please don't be shy to c+h or w2 with me! (I won't respond, sometimes.) also, please don't take huge inspos off my ponies, or else I might think that you're copying me!!
   
   ⊹₊˚‧︵‿︵‧˚₊
   sx3 , 3w2 - minor | 18+, 12- DNIUC
