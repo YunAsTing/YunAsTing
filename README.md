@@ -17,7 +17,7 @@ you can call me Ama or Yun!
  
 🐇🩷
 
-𑣲ᢉ𐭩- I am in fandoms such as ; BLUE LOCK, honkai impact 3rd, Honkai Star Rail, Limbus Company and Hello Charlotte. 
+𑣲ᢉ𐭩- I am in fandoms such as ; BLUE LOCK, Honkai Impact 3rd, Honkai Star Rail, Limbus Company, Tokyo Revengers and Hello Charlotte. 
 
 ..
 𐔌՞ ܸ.ˬ.ܸ՞𐦯 I love using emoticons and emojis! 
